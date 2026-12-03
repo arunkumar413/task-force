@@ -29,9 +29,7 @@ export function Comment({
           </div>
         </div>
         <div className="comment-attachment-container">
-          <AttachmentCarousel
-            attachmentData={attachments === null ? [] : attachments}
-          />
+          <AttachmentCarousel attachmentData={attachments === null ? [] : attachments} />
         </div>
       </div>
       {/* <p>{item.comment}</p> */}

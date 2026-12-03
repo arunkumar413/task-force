@@ -65,7 +65,6 @@ export const taskViewSlice = createSlice({
 });
 
 // Action creators are generated for each case reducer function
-export const { increment, decrement, incrementByAmount, categorizeTasks } =
-  taskViewSlice.actions;
+export const { increment, decrement, incrementByAmount, categorizeTasks } = taskViewSlice.actions;
 
 export default taskViewSlice.reducer;

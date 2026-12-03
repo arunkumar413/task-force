@@ -36,7 +36,7 @@ export async function apiRequest(dispatch, key, url, options) {
         statusCode: response.status,
         data: payload?.data ?? payload,
         error: getError(payload, response),
-      })
+      }),
     );
 
     return { response, payload };
@@ -47,9 +47,8 @@ export async function apiRequest(dispatch, key, url, options) {
         statusCode: null,
         data: null,
         error: { message: error.message || "Unable to reach the server." },
-      })
+      }),
     );
     throw error;
   }
 }
-

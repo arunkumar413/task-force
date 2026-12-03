@@ -67,10 +67,7 @@ export function Labels({ selectedLabels, setSelectedLabels }) {
   });
 
   return (
-    <div
-      style={{ display: "flex", flexDirection: "row", gap: "1rem" }}
-      className="Labels"
-    >
+    <div style={{ display: "flex", flexDirection: "row", gap: "1rem" }} className="Labels">
       {labelElements}
     </div>
   );

@@ -17,18 +17,12 @@ export function AttachmentCarousel({ attachmentData }) {
   };
 
   const commentAttachmentElements = attachmentData.map(function (item, index) {
-    return (
-      <img
-        key={item.id.toString()}
-        style={{ width: 60, height: 60 }}
-        src={item.link}
-      />
-    );
+    return <img key={item.id.toString()} style={{ width: 60, height: 60 }} src={item.link} />;
   });
 
   const carouselElements = commentAttachmentElements.slice(
     currentIndex,
-    currentIndex + itemsPerPage
+    currentIndex + itemsPerPage,
   );
 
   return (

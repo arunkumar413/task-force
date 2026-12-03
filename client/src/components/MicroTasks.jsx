@@ -20,7 +20,7 @@ export function MicroTasks() {
     function () {
       setTransformedData(transFormedMicroTasks);
     },
-    [microTasks]
+    [microTasks],
   );
 
   function handleEdit(evt, clickedItem) {

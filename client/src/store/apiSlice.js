@@ -18,11 +18,8 @@ export const apiSlice = createSlice({
   },
 });
 
-export const { setApiResponse, clearApiResponse, clearApiResponses } =
-  apiSlice.actions;
+export const { setApiResponse, clearApiResponse, clearApiResponses } = apiSlice.actions;
 
-export const selectApiResponse = (state, key) =>
-  state.api[key] || emptyResponse;
+export const selectApiResponse = (state, key) => state.api[key] || emptyResponse;
 
 export default apiSlice.reducer;
-

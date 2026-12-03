@@ -1,10 +1,6 @@
 import React, { useState } from "react";
 
-export function SelectLabels({
-  LabelsData,
-  selectedLabels,
-  setSelectedLabels,
-}) {
+export function SelectLabels({ LabelsData, selectedLabels, setSelectedLabels }) {
   const [searchTerm, setSearchTerm] = useState("");
 
   function handleSelectLabel(evt, newItem) {
@@ -64,9 +60,7 @@ export function SelectLabels({
       <div className="search-labels-contianer">{labelElements}</div>
 
       <h3>Selected labels</h3>
-      <div style={{ display: "flex", gap: "1rem", flexWrap: "wrap" }}>
-        {selectedLabelElements}
-      </div>
+      <div style={{ display: "flex", gap: "1rem", flexWrap: "wrap" }}>{selectedLabelElements}</div>
     </div>
   );
 }

@@ -52,9 +52,7 @@ export function UserSelectDropDown({
         value={selectedItem.email}
         onChange={handleInputChange}
       />{" "}
-      <div
-        className={showDropDown ? "drop-down-list-show" : "drop-down-list-hide"}
-      >
+      <div className={showDropDown ? "drop-down-list-show" : "drop-down-list-hide"}>
         {optionElements}
       </div>
     </div>

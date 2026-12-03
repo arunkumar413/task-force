@@ -1,14 +1,7 @@
 import React from "react";
 import { Link } from "react-router-dom";
 
-export function TaskPageHeader({
-  title,
-  user,
-  priority,
-  dueDate,
-  status,
-  taskId,
-}) {
+export function TaskPageHeader({ title, user, priority, dueDate, status, taskId }) {
   return (
     <div className="selected-task-page-header-title rc-TaskPageHeader">
       <span className="task-title">{title}</span>

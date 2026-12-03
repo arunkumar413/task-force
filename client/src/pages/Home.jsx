@@ -1,11 +1,5 @@
 import React, { useEffect, useState } from "react";
-import {
-  RecoilRoot,
-  atom,
-  selector,
-  useRecoilState,
-  useRecoilValue,
-} from "recoil";
+import { RecoilRoot, atom, selector, useRecoilState, useRecoilValue } from "recoil";
 
 import { Link } from "react-router-dom";
 import { Header } from "../components/Header";
@@ -69,12 +63,15 @@ export function Home() {
       <Header />
       <div className="app-component">
         <h1>
-          Hello Webpack+React+React router+Redux toolkit + Express + Server side
-          session + RBAC
+          Hello Webpack+React+React router+Redux toolkit + Express + Server side session + RBAC
         </h1>
         <h4>count: {count}</h4>
-        <button className="text-lg" onClick={handleIncrement}>increment</button>
-        <button className="text-lg" onClick={handleDecrement}>decrement</button>
+        <button className="text-lg" onClick={handleIncrement}>
+          increment
+        </button>
+        <button className="text-lg" onClick={handleDecrement}>
+          decrement
+        </button>
         <h2 style={{ textAlign: "center" }}> Tasks </h2>
         <div
           style={{

@@ -14,10 +14,7 @@ export function IsDateFallsInNextWeek(dateToCheck) {
   const nextWeekDate = addWeeks(currentDate, 1);
   const nextWeekStart = startOfWeek(nextWeekDate);
   const nextWeekEnd = endOfWeek(nextWeekDate);
-  if (
-    isAfter(dateToCheck, nextWeekStart) &&
-    isBefore(dateToCheck, nextWeekEnd)
-  ) {
+  if (isAfter(dateToCheck, nextWeekStart) && isBefore(dateToCheck, nextWeekEnd)) {
     return true;
   } else {
     return false;
@@ -47,10 +44,7 @@ export function isDateFallsInNextMonth(ISOdateString) {
   const dateToCheck = new Date(ISOdateString);
   const endOfCurrentMonth = endOfMonth(currentDate);
 
-  if (
-    isAfter(dateToCheck, endOfCurrentMonth) &&
-    isBefore(dateToCheck, endOfMonth(nextMonthDate))
-  ) {
+  if (isAfter(dateToCheck, endOfCurrentMonth) && isBefore(dateToCheck, endOfMonth(nextMonthDate))) {
     return true;
   } else {
     return false;
@@ -175,7 +169,7 @@ export function transformTaskData(data) {
     debugger;
 
     const commentIndex = transformedData[item.task_id].comments.findIndex(
-      (comment) => comment.comment_t_id === item.comment_t_id
+      (comment) => comment.comment_t_id === item.comment_t_id,
     );
 
     if (commentIndex === -1) {

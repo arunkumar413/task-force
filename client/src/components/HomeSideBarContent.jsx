@@ -40,7 +40,7 @@ export function HomeSideBarContent() {
       dispatch(filterTasks());
       dispatch(categorizeTasks());
     },
-    [isLowSelected, isMediumSelected, isHighSelected, isUrgentSelected]
+    [isLowSelected, isMediumSelected, isHighSelected, isUrgentSelected],
   );
 
   return (
@@ -79,12 +79,7 @@ export function HomeSideBarContent() {
       />
       <label htmlFor="Urgent"> Urgent</label> <br />
       <h4> Select task status </h4>
-      <input
-        type="checkbox"
-        id="in-progress"
-        name="in-progress"
-        value="In progress"
-      />
+      <input type="checkbox" id="in-progress" name="in-progress" value="In progress" />
       <label htmlFor="in-progress"> In progress</label> <br />
       <input type="checkbox" id="done" name="done" value="Done" />
       <label htmlFor="done"> Done</label> <br />

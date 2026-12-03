@@ -42,33 +42,18 @@ export function RegisterUser() {
       <h2> Register User</h2>
       <div className="form-element-style">
         <label htmlFor="username">Username</label>
-        <input
-          placeholder="username"
-          onChange={handleUserInfo}
-          type="text"
-          name="username"
-        />
+        <input placeholder="username" onChange={handleUserInfo} type="text" name="username" />
       </div>
       <div className="form-element-style">
         <label htmlFor="email">Email</label>
 
-        <input
-          placeholder="email"
-          onChange={handleUserInfo}
-          type="email"
-          name="email"
-        />
+        <input placeholder="email" onChange={handleUserInfo} type="email" name="email" />
       </div>
 
       <div className="form-element-style">
         <label htmlFor="password">Password</label>
 
-        <input
-          placeholder="password"
-          onChange={handleUserInfo}
-          type="password"
-          name="password"
-        />
+        <input placeholder="password" onChange={handleUserInfo} type="password" name="password" />
       </div>
 
       <div className="form-element-style">
@@ -81,7 +66,9 @@ export function RegisterUser() {
           name="confirmPassword"
         />
       </div>
-      <button className="text-lg" onClick={handleRegister}>Register</button>
+      <button className="text-lg" onClick={handleRegister}>
+        Register
+      </button>
     </div>
   );
 }
